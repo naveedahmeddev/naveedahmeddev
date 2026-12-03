@@ -18,11 +18,6 @@
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=naveedahmeddev&show_icons=true&hide_border=true&bg_color=001F3F&title_color=64FFDA&icon_color=64FFDA&text_color=CCD6F6&ring_color=64FFDA" alt="Naveed's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naveedahmeddev&layout=compact&hide_border=true&bg_color=001F3F&title_color=64FFDA&text_color=CCD6F6" alt="Top languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=naveedahmeddev&hide_border=true&background=001F3F&ring=64FFDA&fire=64FFDA&currStreakLabel=64FFDA&currStreakNum=64FFDA&sideNums=64FFDA&sideLabels=CCD6F6&dates=8892B0&stroke=233554" alt="GitHub streak" />
 </p>
 
